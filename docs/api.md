@@ -46,9 +46,9 @@ URLs, and passes ARIA attributes, `role`, and `tabindex` from the host to the in
 
 ### Slots
 
-| Name      | Description                                         |
-| --------- | --------------------------------------------------- |
-| (default) | The link's visible content: text, an icon, or both. |
+| Name      | Category | Description                                         |
+| --------- | -------- | --------------------------------------------------- |
+| (default) | ui       | The link's visible content: text, an icon, or both. |
 
 ### CSS shadow parts
 
